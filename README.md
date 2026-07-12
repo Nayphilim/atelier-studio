@@ -2,24 +2,33 @@
 
 > Small on purpose. Senior by design.
 
-A concept client site — part of the [Nathan AI Solutions](https://github.com/Nayphilim) portfolio,
-showcasing a production-quality build in a specific modern stack.
+A concept design-studio site — part of the
+[Nathan AI Solutions](https://github.com/Nayphilim) portfolio.
 
-**Stack:** Nuxt 4 (Vue 3) + GSAP
+**Stack:** Nuxt 4 (Vue 3) + GSAP ScrollTrigger, prerendered to static HTML.
 
 ## About
 
-A senior design studio's portfolio — scroll-driven storytelling, sticky-stacking project panels with bespoke animated compositions, and a filterable work grid. Motion is the headline.
+A studio portfolio built around motion. The home page is five full-viewport sticky panels that
+stack on scroll, each a bespoke animated composition (fragrance packaging, a count-up fintech
+dashboard, restaurant identity, an architecture line-drawing, a music equaliser). GSAP
+ScrollTrigger drives the staggered reveals. Also: a filterable work grid, per-project case
+studies, a studio page, and a contact form — with animated page transitions between them.
 
-## Status
+## Develop
 
-🚧 **In progress.** This repository is initialised; the full build lands in its portfolio
-phase. The live demo will be linked here once deployed.
+```bash
+npm install
+make dev      # Nuxt dev server (http://localhost:3000)
+make lint     # nuxt typecheck + prettier
+make test     # vitest
+make build    # prerendered static build → .output/public/
+```
 
 ## Notes
 
-- The brand, copy, and imagery are fictional concept work created for portfolio purposes.
-- Any photography is used under the Unsplash license and credited in `CREDITS.md`.
+- Brand and copy are fictional concept work for portfolio purposes.
+- Photography is from Unsplash (optimised into `public/img/`); see `CREDITS.md`.
 
 ## License
 
