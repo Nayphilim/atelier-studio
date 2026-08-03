@@ -51,13 +51,14 @@ function navStyle(active: boolean) {
         "
         >STUDIO</NuxtLink
       >
-      <div style="display: flex; gap: 34px; font-size: 13.5px">
+      <div class="nav-a-group" style="display: flex; gap: 34px; font-size: 13.5px">
         <NuxtLink to="/work" class="nav-a" :style="navStyle(onWork)">Work</NuxtLink>
         <NuxtLink to="/studio" class="nav-a" :style="navStyle(onStudio)">Studio</NuxtLink>
         <NuxtLink to="/contact" class="nav-a" :style="navStyle(onContact)">Contact</NuxtLink>
       </div>
       <NuxtLink
         to="/contact"
+        class="nav-available"
         style="
           font-size: 13px;
           color: var(--blue);
